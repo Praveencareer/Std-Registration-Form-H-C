@@ -1,0 +1,90 @@
+*{
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 7px;
+    /* margin-bottom: 40px; */
+}
+
+body{
+    background-color: rgb(222, 237, 222);
+}
+
+h2{
+    color: rgb(79, 136, 79);
+}
+
+label{
+    display: inline-block;
+    margin-bottom: 5px;
+    color: rgb(55, 50, 50);
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="date"]{
+    width: 270px;
+    padding: 6px;
+    background-color: rgb(240, 241, 240);
+    margin-bottom: 40px;
+}
+
+input{
+    border: 1px solid rgb(188, 182, 182);
+}
+
+button{
+    background-color: rgb(18, 152, 18);
+    color: white;
+    padding: 8px;
+    cursor: pointer;
+}
+
+input:focus{
+    outline: none;
+    border: 2px solid green;
+}
+
+button:hover{
+    background-color: rgb(2, 87, 2);
+}
+
+hr{
+    margin-bottom: 1px;
+}
+
+.space{
+    margin-bottom: 30px;
+}
+
+table,th,td{
+    border: 1px solid black;
+    border-collapse: collapse;
+    padding: 5px;
+}
+
+tr th{
+    background-color: rgb(35, 140, 35);
+    color: white;
+    font-weight:300;
+}
+
+tr:hover{
+    background-color: rgb(177, 231, 177);
+}
+
+input[type="checkbox"]{
+    transform: scale(1.2);
+}
+
+input[type="radio"]{
+    transform: scale(1.1);
+}
+
+input[type="checkbox"]:checked{
+    accent-color: rgb(18, 152, 18);
+}
+
+input[type="radio"]:checked{
+    accent-color: rgb(18, 152, 18);
+}
